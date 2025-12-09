@@ -217,6 +217,13 @@ struct nrf_modem_lib_at_cfun_cb {
  */
 void nrf_modem_fault_handler(struct nrf_modem_fault_info *fault_info);
 
+/**
+ * @brief Returns the status of the modem intialized sequence.
+ * 
+ * @retval - true if the modem library has completed initialization, false otherwise.
+ */
+bool nrf_modem_lib_modem_is_initialized(void);
+
 #if defined(CONFIG_NRF_MODEM_LIB_FAULT_STRERROR) || defined(__DOXYGEN__)
 /**
  * @brief Retrieve a statically allocated textual description of a given fault.

@@ -247,3 +247,8 @@ int nrf_modem_lib_shutdown(void)
 
 	return 0;
 }
+
+bool nrf_modem_lib_modem_is_initialized(void)
+{
+	return nrf_modem_is_initialized();
+}
